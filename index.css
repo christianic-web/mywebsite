@@ -1,0 +1,31 @@
+.title {
+
+color:white	;
+text-align: center;
+justify-content: 	center	;
+display: 	flex	;
+background: black;
+height:80px;
+
+
+}
+
+img {
+	justify-content: left;
+	display: flex	;
+	width: 	500px;
+}
+.image-content{
+	display:flex;
+	justify-content: center	;
+	align-items:center	;
+	background: 	black	;
+
+}.h{
+	border: solid	white	;
+	border-top: 	solid	white	;
+
+}
+
+
+}
